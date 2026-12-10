@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+repurposer-data.json
+repurposer-data.json.bak
+out/
+.DS_Store
